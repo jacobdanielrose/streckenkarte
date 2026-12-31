@@ -1,0 +1,21 @@
+# Docker Compose for local dev
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: streckenkarte-db
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: ${DB_USER:-streckenkarte}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-devpassword}
+      POSTGRES_DB: ${DB_NAME:-streckenkarte}
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - dbdata:/var/lib/postgresql/data
+
+volumes:
+  dbdata:

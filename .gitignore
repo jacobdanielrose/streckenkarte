@@ -1,0 +1,41 @@
+# Nuxt dev/build outputs
+.output
+.data
+.nuxt
+.nitro
+.cache
+dist
+
+# Node dependencies
+node_modules
+
+# Logs
+logs
+*.log
+
+# Misc
+.DS_Store
+.fleet
+.idea
+*.swp
+*.swo
+*~
+
+# Local env files
+.env
+.env.*
+!.env.example
+
+# Testing
+coverage
+*.spec.ts.snap
+
+# TypeScript
+*.tsbuildinfo
+
+# Docker
+docker-data/
+
+# IDE - VSCode
+.vscode/settings.json
+.vscode/launch.json

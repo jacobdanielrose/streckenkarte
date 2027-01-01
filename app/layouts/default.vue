@@ -17,7 +17,7 @@ const open = ref(true)
         />
       </div>
 
-      <div class="flex-1 p-4">
+      <div class="flex-1">
         <slot />
       </div>
     </div>

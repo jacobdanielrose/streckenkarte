@@ -1,6 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
-  modules: ['@nuxt/devtools', '@nuxt/eslint', '@nuxt/fonts', '@nuxt/icon/module', '@nuxt/image', '@nuxt/ui', '@nuxthub/core', 'nuxt-zod', '@nuxtjs/better-auth'],
+  modules: ['@nuxt/devtools', '@nuxt/eslint', '@nuxt/fonts', '@nuxt/icon/module', '@nuxt/image', '@nuxt/ui', '@nuxthub/core', 'nuxt-zod', '@nuxtjs/better-auth', 'nuxt-maplibre'],
   devtools: {
     enabled: true,
 

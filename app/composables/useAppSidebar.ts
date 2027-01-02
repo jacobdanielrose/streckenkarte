@@ -12,6 +12,7 @@ export function useAppSidebar() {
         label: 'Journeys',
         icon: 'i-lucide-train',
         badge: state === 'expanded' ? journeyCount.value : undefined,
+        to: '/journeys',
       },
       {
         label: 'Favorites',

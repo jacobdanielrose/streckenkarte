@@ -3,10 +3,10 @@ const open = ref(true)
 </script>
 
 <template>
-  <div class="flex flex-1">
+  <div class="flex h-screen">
     <AppSidebar v-model:open="open" />
 
-    <div class="flex-1 flex flex-col">
+    <div class="flex-1 flex flex-col min-w-0">
       <div class="h-(--ui-header-height) shrink-0 flex items-center px-4 border-b border-default">
         <UButton
           icon="i-lucide-panel-left"
@@ -17,7 +17,10 @@ const open = ref(true)
         />
       </div>
 
-      <div class="flex-1">
+      <div class="flex flex-1 min-h-1">
+        <div class="flex-1 min-w-0 relative">
+          <MapView class="absolute inset-0" />
+        </div>
         <slot />
       </div>
     </div>

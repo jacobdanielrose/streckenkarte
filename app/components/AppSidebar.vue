@@ -1,12 +1,12 @@
 <script setup lang="ts">
-const model = defineModel<boolean>('open', { default: true })
+const model = defineModel<boolean>('open', { default: false })
 
 const { getItems, user, userItems } = useAppSidebar()
 </script>
 
 <template>
   <USidebar
-    v-model:open="model"
+    :open="model"
     collapsible="icon"
     rail
     :ui="{
